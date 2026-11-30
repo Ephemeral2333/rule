@@ -2,13 +2,16 @@
 # NAME: DIRECT - 直连规则
 # AUTHOR: Custom
 # REPO: https://github.com/your-repo
-# UPDATED: 2025-12-23
-# DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 2
-# DOMAIN: 1
+# UPDATED: 2026-11-30
+# DOMAIN-KEYWORD: 2
+# DOMAIN-SUFFIX: 3
+# DOMAIN: 2
 # TOTAL: 7
 # ===================================
 DOMAIN-KEYWORD,wise
 DOMAIN-KEYWORD,ifast
 DOMAIN-SUFFIX,cug.edu.cn
 DOMAIN,tw-avatar.s3.eu-central-1.amazonaws.com
+DOMAIN-SUFFIX,fsm.global
+DOMAIN-SUFFIX,fundsupermart.com
+DOMAIN,eu01.zimperium.com
