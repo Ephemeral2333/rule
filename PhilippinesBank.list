@@ -3,9 +3,9 @@
 # AUTHOR: Custom
 # REPO: https://github.com/Ephemeral2333/rule
 # UPDATED: 2026-12-01
-# DOMAIN-SUFFIX: 3
+# DOMAIN-SUFFIX: 4
 # DOMAIN: 1
-# TOTAL: 4
+# TOTAL: 5
 # ===================================
 
 # GCash
@@ -13,3 +13,6 @@ DOMAIN-SUFFIX,gcash.com
 DOMAIN-SUFFIX,mynt.xyz
 DOMAIN-SUFFIX,mynt.com.ph
 DOMAIN,mgs-region-gcash.alipayplus.com
+
+# Fuse Financing
+DOMAIN-SUFFIX,fuselending.com
